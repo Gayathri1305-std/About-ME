@@ -34,8 +34,6 @@ Here are some of my beginner projects (more coming 🚀):
 
 🔹 Connect with Me
 
-📧 Email: (you can add if you want)
+📧 Email: lgayathri3003@gmail.com
 
-💼 LinkedIn
-
-✨ Thanks for visiting my profile! Check out my repos 👇
+💼 https://www.linkedin.com/in/chebiyyam-lakshmi-gayathri-a4611a290/
